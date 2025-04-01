@@ -1,0 +1,85 @@
+/* Button highlight styles */
+.bug-reporter-highlight {
+  outline: 2px solid #ff4444 !important;
+  outline-offset: 2px !important;
+  position: relative !important;
+  z-index: 10000 !important;
+}
+
+/* Flag tooltip styles */
+.bug-reporter-tooltip {
+  position: absolute;
+  z-index: 10001;
+  background: white;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  padding: 8px;
+  display: none;
+}
+
+.bug-reporter-flag {
+  cursor: pointer;
+  font-size: 20px;
+  padding: 4px;
+  transition: transform 0.2s;
+}
+
+.bug-reporter-flag:hover {
+  transform: scale(1.1);
+}
+
+/* Form styles */
+.bug-reporter-form {
+  margin-top: 8px;
+  width: 200px;
+}
+
+.bug-reporter-form textarea {
+  width: 100%;
+  min-height: 60px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  resize: vertical;
+}
+
+.bug-reporter-submit {
+  width: 100%;
+  padding: 8px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.bug-reporter-submit:hover {
+  background: #45a049;
+}
+
+/* Notification styles */
+.bug-reporter-notification {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #333;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  z-index: 10002;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+} 

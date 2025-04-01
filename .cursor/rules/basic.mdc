@@ -1,0 +1,12 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# Rules
+
+- All code source in @src
+- Only one instance for supabase
+- no duplicate code
+- all code in /src/* and public
+- all output in dist 

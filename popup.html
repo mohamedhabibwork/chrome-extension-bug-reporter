@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bug Reporter</title>
+  <style>
+    body {
+      width: 400px;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .title {
+      font-size: 18px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .toggle-button {
+      padding: 6px 12px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .toggle-button:hover {
+      background: #45a049;
+    }
+
+    .reports-list {
+      max-height: 400px;
+      overflow-y: auto;
+    }
+
+    .report-item {
+      padding: 12px;
+      border: 1px solid #eee;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    .report-url {
+      font-size: 12px;
+      color: #666;
+      margin-bottom: 4px;
+      word-break: break-all;
+    }
+
+    .report-button {
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .report-note {
+      font-size: 14px;
+      color: #333;
+    }
+
+    .report-timestamp {
+      font-size: 12px;
+      color: #999;
+      margin-top: 4px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 32px;
+      color: #666;
+    }
+
+    .empty-state p {
+      margin: 8px 0;
+    }
+
+    .shortcut-hint {
+      font-size: 12px;
+      color: #666;
+      margin-top: 8px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="title">Bug Reporter</div>
+    <button id="toggleHighlight" class="toggle-button">Toggle Highlight</button>
+  </div>
+
+  <div id="reportsList" class="reports-list">
+    <div class="empty-state">
+      <p>No reports yet</p>
+      <p>Hover over any button and click the flag icon to report a bug</p>
+    </div>
+  </div>
+
+  <div class="shortcut-hint">
+    Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>H</kbd> to toggle highlight mode
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html> 
